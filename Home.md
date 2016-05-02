@@ -1,4 +1,4 @@
-Sono un cittadino di Desio che vorrebbe che i suoi con-cittadini avessero la possibilità di confrontare le proposte di ogni forza politica.
+Questo è un contenitore che vuole fornire ai cittadini desiani la possibilità di confrontare le proposte di ogni forza politica.
 
 Lista delle forze politiche:
 
